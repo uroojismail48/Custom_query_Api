@@ -4,8 +4,11 @@
   "description": "",
   "main": "index.js",
   "type":  "module",
+   "homepage": "https://uroojismail48.github.io/API-fetching",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+     "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "keywords": [],
   "author": "",
